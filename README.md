@@ -26,6 +26,10 @@
 
 https://cryotale.com
 
+<img width="1919" height="924" alt="475ddacb993dc014768235a07ed0d02f" src="https://github.com/user-attachments/assets/74b57082-cbb5-4ca2-a33b-e1699d24a488" />
+<img width="1909" height="926" alt="4a7ef40f6181160672c4735b7c43bd0d" src="https://github.com/user-attachments/assets/77cd209d-abc2-4bcd-aba9-20e406e4fa71" />
+
+
 ## 关于项目
 
 - 创始人：Akai
