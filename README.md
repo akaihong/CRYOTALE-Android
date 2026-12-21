@@ -18,9 +18,9 @@
 
 平台设有独立的年龄限制内容分区。
 
-## Android 客户端
+## 📥 Android 客户端下载
 
-本仓库用于发布冰叙域 Android 客户端、版本更新说明以及问题反馈。
+[⬇️ 下载最新版本 APK](https://github.com/akaihong/CRYOTALE-Android/releases/latest)
 
 ## 官方网站
 
